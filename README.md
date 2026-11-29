@@ -28,7 +28,3 @@ This project analyzes employee data to understand employee attrition and workfor
 
 # Conclusion
 This project provides insights into employee attrition and workforce trends to support better HR decision-making.
-
-Conclusion
-
-This project provides insights into employee attrition and workforce trends to support better HR decision-making.
